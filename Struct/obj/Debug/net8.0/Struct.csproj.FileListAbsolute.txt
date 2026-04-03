@@ -1,0 +1,14 @@
+F:\Course\C# mastring\Struct\Struct\bin\Debug\net8.0\Struct.exe
+F:\Course\C# mastring\Struct\Struct\bin\Debug\net8.0\Struct.deps.json
+F:\Course\C# mastring\Struct\Struct\bin\Debug\net8.0\Struct.runtimeconfig.json
+F:\Course\C# mastring\Struct\Struct\bin\Debug\net8.0\Struct.dll
+F:\Course\C# mastring\Struct\Struct\bin\Debug\net8.0\Struct.pdb
+F:\Course\C# mastring\Struct\Struct\obj\Debug\net8.0\Struct.GeneratedMSBuildEditorConfig.editorconfig
+F:\Course\C# mastring\Struct\Struct\obj\Debug\net8.0\Struct.AssemblyInfoInputs.cache
+F:\Course\C# mastring\Struct\Struct\obj\Debug\net8.0\Struct.AssemblyInfo.cs
+F:\Course\C# mastring\Struct\Struct\obj\Debug\net8.0\Struct.csproj.CoreCompileInputs.cache
+F:\Course\C# mastring\Struct\Struct\obj\Debug\net8.0\Struct.dll
+F:\Course\C# mastring\Struct\Struct\obj\Debug\net8.0\refint\Struct.dll
+F:\Course\C# mastring\Struct\Struct\obj\Debug\net8.0\Struct.pdb
+F:\Course\C# mastring\Struct\Struct\obj\Debug\net8.0\Struct.genruntimeconfig.cache
+F:\Course\C# mastring\Struct\Struct\obj\Debug\net8.0\ref\Struct.dll
